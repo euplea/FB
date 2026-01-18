@@ -1,0 +1,5 @@
+{
+  "name": "FamigliaBudget",
+  "description": "Una web app elegante per la gestione della contabilità familiare con budget, tracciamento delle spese e analisi AI. Dati esportabili in formato CSV (punto e virgola) per compatibilità con Google Drive.",
+  "requestFramePermissions": []
+}
